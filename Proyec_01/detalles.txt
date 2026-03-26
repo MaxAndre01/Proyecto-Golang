@@ -1,0 +1,30 @@
+🎯 El Proyecto: "Validador de Acceso a Discoteca"
+Tu misión es crear un programa que decida si una persona puede entrar a un club nocturno y si obtiene algún beneficio.
+
+Las Reglas del Negocio (Tus objetivos):
+Variables: Crea variables para la edad del cliente y para saber si tiene una invitacion (esta última debe ser tipo bool).
+
+Condiciones y Operadores Lógicos:
+
+Si la persona tiene menos de 18 años, el programa debe imprimir: "Acceso denegado: Eres menor de edad".
+
+Si la persona tiene entre 18 y 21 años, puede entrar pero el programa debe imprimir: "Acceso concedido: Solo puedes beber refrescos".
+
+Si la persona tiene 22 años o más, puede entrar y el programa debe imprimir: "Acceso concedido: Puedes pasar a la barra libre".
+
+El "Bonus" (Operador AND &&):
+
+Si la persona es mayor de 18 Y además tiene una invitacion verdadera, el programa debe imprimir un mensaje extra: "¡Bienvenido VIP! Tienes un pase a la zona privada".
+
+Operador de Asignación:
+
+Crea una variable llamada capacidadActual. Cada vez que alguien entre (según tus condiciones anteriores), usa un operador de asignación (+=) para sumar 1 a esa variable y luego imprime el total.
+
+¿Cómo empezar?
+Abre tu editor de Go.
+
+Escribe el package main y la función func main().
+
+Declara tus variables al principio.
+
+Usa los if, else if y else para aplicar las reglas.
